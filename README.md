@@ -1,4 +1,11 @@
-## Hi there 👋
+### Yatharth Chakravarty
+
+Corporate law intern and writer. Published on LiveLaw and SCC Online, with work spanning legal research, policy, and advocacy.
+
+- [LinkedIn](https://linkedin.com)
+- [Google Scholar](https://google.com)
+- [ResearchGate](https://researchgate.net)
+- [About.me](https://about.me)
 
 <!--
 **YatharthChakravarty/yatharthchakravarty** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
